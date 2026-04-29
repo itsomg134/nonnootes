@@ -36,7 +36,7 @@ This project demonstrates modern front-end development with a focus on:
 
 ---
 
-## ✦ tech stack
+##  tech stack
 
 - **HTML5** – semantic structure
 - **CSS3** – custom properties, Flexbox, Grid, animations
@@ -46,7 +46,7 @@ This project demonstrates modern front-end development with a focus on:
 
 ---
 
-## ✦ getting started
+##  getting started
 
 To run this project locally:
 
