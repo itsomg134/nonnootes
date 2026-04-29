@@ -1,15 +1,13 @@
-Here is a professional GitHub README for the "nonnootes" brand website project, including setup instructions, features, and tech stack details.
-```markdown
-# nonnootes ✦
+# nonnootes
 
 > **Soft stories, daily rituals.**  
 > A beautifully crafted brand landing page for a slow-living atelier — featuring handmade notebooks, ceramics, and mindful objects.
 
-![nonnootes preview](https://placehold.co/1200x630/f9efe7/c28a70?text=nonnootes+demo)
+<img width="1879" height="4373" alt="image" src="https://github.com/user-attachments/assets/39a3355b-3b1a-49b2-a703-0a954c569531" />
 
 ---
 
-## ✦ about
+##  about
 
 **nonnootes** is a conceptual brand website that embodies warmth, imperfect tactility, and intentional design.  
 The site presents a curated collection of artisanal goods — from stitch-bound notebooks to stoneware vessels — with a gentle, editorial aesthetic.
@@ -27,14 +25,14 @@ This project demonstrates modern front-end development with a focus on:
 
 | Feature | Description |
 | :--- | :--- |
-| 🌿 **Hero section** | Engaging brand story with clear call‑to‑action buttons |
-| 📦 **Product grid** | Dynamically rendered cards showing item name, description, price, and “add to pouch” |
-| 💬 **Toast notifications** | Floating feedback when adding items or subscribing |
-| 📖 **Story / Philosophy** | Soft narrative about slow making and material honesty |
-| ✉️ **Newsletter signup** | Email capture simulation (client‑side validation) |
-| 🧭 **Smooth navigation** | Anchor links scroll gently to sections |
-| 📱 **Fully responsive** | Optimized for desktop, tablet, and mobile views |
-| 🎨 **Custom pastel palette** | Warm terracotta, cream, sage – calming, natural tones |
+|  **Hero section** | Engaging brand story with clear call‑to‑action buttons |
+|  **Product grid** | Dynamically rendered cards showing item name, description, price, and “add to pouch” |
+|  **Toast notifications** | Floating feedback when adding items or subscribing |
+|  **Story / Philosophy** | Soft narrative about slow making and material honesty |
+|  **Newsletter signup** | Email capture simulation (client‑side validation) |
+|  **Smooth navigation** | Anchor links scroll gently to sections |
+|  **Fully responsive** | Optimized for desktop, tablet, and mobile views |
+|  **Custom pastel palette** | Warm terracotta, cream, sage – calming, natural tones |
 
 ---
 
