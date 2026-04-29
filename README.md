@@ -64,7 +64,7 @@ To run this project locally:
 
 ---
 
-## ✦ project structure
+##  project structure
 
 ```
 nonnootes/
@@ -77,7 +77,7 @@ nonnootes/
 
 ---
 
-## ✦ customization
+##  customization
 
 ### Update product catalog
 
@@ -119,7 +119,7 @@ Update the `src` attribute of the `<img>` tag inside `.hero-image`:
 
 ---
 
-## ✦ future improvements
+##  future improvements
 
 - [ ] Add a persistent shopping cart / pouch (localStorage)
 - [ ] Implement actual email subscription backend (Formspree / Netlify Forms)
@@ -130,7 +130,7 @@ Update the `src` attribute of the `<img>` tag inside `.hero-image`:
 
 ---
 
-## ✦ credits
+##  credits
 
 - Design & code by **[Your Name]**
 - Icons by [Font Awesome](https://fontawesome.com/)
@@ -139,21 +139,20 @@ Update the `src` attribute of the `<img>` tag inside `.hero-image`:
 
 ---
 
-## ✦ license
+##  license
 
 MIT License – free to use, modify, and distribute for personal or commercial projects.
 
----
+##  Contact
 
-## ✦ contact
+Om Gedam
 
-For any inquiries or collaborations:
+GitHub: [https://github.com/itsomg134](https://github.com/itsomg134)
 
-- Website: [yourwebsite.com](https://yourwebsite.com)
-- Email: hello@nonnootes.com (placeholder)
-- Instagram: [@nonnootes](https://instagram.com)
+Email: [omgedam123098@gmail.com](mailto:omgedam123098@gmail.com)
 
----
+Twitter (X): [https://twitter.com/omgedam](https://twitter.com/omgedam)
 
-*Made with slow intention and warm tea. ✦*
-```
+LinkedIn: [https://linkedin.com/in/omgedam](https://linkedin.com/in/omgedam)
+
+Portfolio: [https://ogworks.lovable.app](https://ogworks.lovable.app)
