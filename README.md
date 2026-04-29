@@ -21,7 +21,7 @@ This project demonstrates modern front-end development with a focus on:
 
 ---
 
-## ✦ features
+##  features
 
 | Feature | Description |
 | :--- | :--- |
@@ -43,14 +43,6 @@ This project demonstrates modern front-end development with a focus on:
 - **JavaScript (Vanilla)** – DOM manipulation, event handling, product rendering
 - **Font Awesome 6** – icon library for product visuals and social icons
 - **Google Fonts** – Inter + Space Grotesk
-
----
-
-## ✦ live demo
-
-You can view the live version here:  
-🔗 **[nonnootes demo →](https://your-demo-link.com)**  
-*(replace with actual GitHub Pages or Netlify URL)*
 
 ---
 
